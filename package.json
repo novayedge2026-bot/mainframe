@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "build:gh": "VITE_BASE=/mainframe/ tsc -b && vite build"
+    "build:gh": "tsc -b && VITE_BASE=/mainframe/ vite build"
   },
   "dependencies": {
     "react": "^18.3.1",
